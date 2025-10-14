@@ -1,0 +1,22 @@
+
+h1 {
+    font-size: 33px;
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;    
+}
+
+h2 {
+    font-style: italic;
+    font-size: small;
+}
+
+p {
+    font-family: Verdana;
+    font-weight: bold;
+}
+
+/*div {
+    width: 300px; 
+    height: 100px;
+    background-color: yellow;
+}
